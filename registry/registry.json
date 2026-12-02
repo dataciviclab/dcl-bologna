@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "dcl-bologna",
   "source_repo": "dataciviclab/dcl-bologna",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-02",
   "gcs": {
     "clean": "year",
     "prefix": "bologna/"
@@ -103,7 +103,7 @@
         "bolognawifi_matrice__mart_wifi_od"
       ],
       "last_run": {
-        "at": "2026-11-27T11:07:37.595582+00:00",
+        "at": "2026-12-02T00:51:14.004398+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -125,7 +125,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 764218
+        "2026": 765237
       },
       "columns": [
         {
@@ -181,7 +181,7 @@
         "centraline_aria__mart_aria_mese"
       ],
       "last_run": {
-        "at": "2026-11-27T11:09:24.896263+00:00",
+        "at": "2026-12-02T00:52:56.131878+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -203,7 +203,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 585032
+        "2026": 589736
       },
       "columns": [
         {
@@ -298,7 +298,7 @@
         "colonnine_bici__mart_colonnine_ora"
       ],
       "last_run": {
-        "at": "2026-11-27T11:10:25.194351+00:00",
+        "at": "2026-12-02T00:54:11.390842+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -572,7 +572,7 @@
         "esercizi_somministrazione__mart_esercizi_stato"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:01.494491+00:00",
+        "at": "2026-12-02T00:54:56.470678+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -800,7 +800,7 @@
         "incarichi__mart_incarichi_soggetti"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:05.283577+00:00",
+        "at": "2026-12-02T00:55:00.168387+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -991,7 +991,7 @@
         "indici_fragilita__mart_fragilita_quartiere"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:06.917686+00:00",
+        "at": "2026-12-02T00:55:02.987089+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1015,7 +1015,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 1814
+        "2026": 1813
       },
       "columns": [
         {
@@ -1149,7 +1149,7 @@
         "lavori_pubblici__mart_cantiere_via"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:08.644845+00:00",
+        "at": "2026-12-02T00:55:04.823409+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1258,7 +1258,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 9460
+        "2026": 9465
       },
       "columns": [
         {
@@ -1284,7 +1284,7 @@
         "precipitazioni_bologna__mart_precipitazioni_anno"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:11.136648+00:00",
+        "at": "2026-12-02T00:55:07.012361+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1339,7 +1339,7 @@
         "reddito_mediano__mart_reddito_area"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:12.884576+00:00",
+        "at": "2026-12-02T00:55:08.571661+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1491,7 +1491,7 @@
         "rifter_archi__mart_quartiere_archi"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:13.962808+00:00",
+        "at": "2026-12-02T00:55:09.541181+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1515,7 +1515,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 77617
+        "2026": 77619
       },
       "columns": [
         {
@@ -1718,7 +1718,7 @@
         "rifter_civici__mart_zona_civici"
       ],
       "last_run": {
-        "at": "2026-11-27T11:11:17.462694+00:00",
+        "at": "2026-12-02T00:55:12.748066+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1892,7 +1892,7 @@
         "spire_traffico__mart_spire_trend"
       ],
       "last_run": {
-        "at": "2026-11-27T11:15:17.818887+00:00",
+        "at": "2026-12-02T00:59:34.343055+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1914,7 +1914,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 9460
+        "2026": 9465
       },
       "columns": [
         {
@@ -1952,7 +1952,7 @@
         "temperature_bologna__mart_temperatura_anno"
       ],
       "last_run": {
-        "at": "2026-11-27T11:16:09.071384+00:00",
+        "at": "2026-12-02T01:00:28.909648+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2137,7 +2137,7 @@
         "varchi_ztl__mart_varchi_varco"
       ],
       "last_run": {
-        "at": "2026-11-27T11:16:10.604066+00:00",
+        "at": "2026-12-02T01:00:30.360850+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
