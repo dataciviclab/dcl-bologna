@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "dcl-bologna",
   "source_repo": "dataciviclab/dcl-bologna",
-  "updated_at": "2026-12-02",
+  "updated_at": "2027-01-01",
   "gcs": {
     "clean": "year",
     "prefix": "bologna/"
@@ -103,7 +103,7 @@
         "bolognawifi_matrice__mart_wifi_od"
       ],
       "last_run": {
-        "at": "2026-12-02T00:51:14.004398+00:00",
+        "at": "2027-01-01T14:28:58.299772+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -125,7 +125,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 765237
+        "2026": 770529
       },
       "columns": [
         {
@@ -181,7 +181,7 @@
         "centraline_aria__mart_aria_mese"
       ],
       "last_run": {
-        "at": "2026-12-02T00:52:56.131878+00:00",
+        "at": "2027-01-01T14:30:54.127176+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -203,7 +203,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 589736
+        "2026": 603824
       },
       "columns": [
         {
@@ -298,7 +298,7 @@
         "colonnine_bici__mart_colonnine_ora"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:11.390842+00:00",
+        "at": "2027-01-01T14:31:52.056012+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -572,7 +572,7 @@
         "esercizi_somministrazione__mart_esercizi_stato"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:56.470678+00:00",
+        "at": "2027-01-01T14:32:29.833778+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -671,7 +671,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 762
+        "2026": 765
       },
       "columns": [
         {
@@ -800,7 +800,7 @@
         "incarichi__mart_incarichi_soggetti"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:00.168387+00:00",
+        "at": "2027-01-01T14:32:34.237617+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -991,7 +991,7 @@
         "indici_fragilita__mart_fragilita_quartiere"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:02.987089+00:00",
+        "at": "2027-01-01T14:32:36.924548+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1015,7 +1015,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 1813
+        "2026": 1820
       },
       "columns": [
         {
@@ -1149,7 +1149,7 @@
         "lavori_pubblici__mart_cantiere_via"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:04.823409+00:00",
+        "at": "2027-01-01T14:32:38.814324+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1258,7 +1258,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 9465
+        "2026": 9496
       },
       "columns": [
         {
@@ -1284,7 +1284,7 @@
         "precipitazioni_bologna__mart_precipitazioni_anno"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:07.012361+00:00",
+        "at": "2027-01-01T14:32:42.627380+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1339,7 +1339,7 @@
         "reddito_mediano__mart_reddito_area"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:08.571661+00:00",
+        "at": "2027-01-01T14:32:45.845416+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1362,7 +1362,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 8048
+        "2026": 8052
       },
       "columns": [
         {
@@ -1491,7 +1491,7 @@
         "rifter_archi__mart_quartiere_archi"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:09.541181+00:00",
+        "at": "2027-01-01T14:32:48.933982+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1515,7 +1515,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 77619
+        "2026": 77611
       },
       "columns": [
         {
@@ -1718,7 +1718,7 @@
         "rifter_civici__mart_zona_civici"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:12.748066+00:00",
+        "at": "2027-01-01T14:32:53.169173+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1745,7 +1745,7 @@
         "2023": 7513608,
         "2024": 7429464,
         "2025": 7315776,
-        "2026": 6310560
+        "2026": 6926976
       },
       "columns": [
         {
@@ -1892,7 +1892,7 @@
         "spire_traffico__mart_spire_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:59:34.343055+00:00",
+        "at": "2027-01-01T14:36:33.390771+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1914,7 +1914,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 9465
+        "2026": 9496
       },
       "columns": [
         {
@@ -1952,7 +1952,7 @@
         "temperature_bologna__mart_temperatura_anno"
       ],
       "last_run": {
-        "at": "2026-12-02T01:00:28.909648+00:00",
+        "at": "2027-01-01T14:37:18.023075+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1975,7 +1975,7 @@
         "end": 2026
       },
       "partitions": {
-        "2026": 19574931
+        "2026": 19805331
       },
       "columns": [
         {
@@ -2137,7 +2137,7 @@
         "varchi_ztl__mart_varchi_varco"
       ],
       "last_run": {
-        "at": "2026-12-02T01:00:30.360850+00:00",
+        "at": "2027-01-01T14:37:19.372113+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2518,6 +2518,147 @@
       ]
     }
   ],
-  "checks": [],
+  "checks": [
+    {
+      "id": "rifter_archi",
+      "status": "warn",
+      "detail": "category 'territorio' fuori dal vocabolario",
+      "action": "usare una categoria del vocabolario chiuso (Appendice A; `support` è ammesso per i dataset di supporto)",
+      "rule": "invalid_category"
+    },
+    {
+      "id": "rifter_civici",
+      "status": "warn",
+      "detail": "category 'territorio' fuori dal vocabolario",
+      "action": "usare una categoria del vocabolario chiuso (Appendice A; `support` è ammesso per i dataset di supporto)",
+      "rule": "invalid_category"
+    },
+    {
+      "id": "bolognawifi_matrice",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "centraline_aria",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "colonnine_bici",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "convivenze",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "emigrati_destinazione",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "esercizi_somministrazione",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "famiglie_tipologia",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "incarichi",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "indici_fragilita",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "popolazione_quartiere",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "precipitazioni_bologna",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "reddito_mediano",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "rifter_archi",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "rifter_civici",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "spire_traffico",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "temperature_bologna",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "varchi_ztl",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "bolognawifi_matrice",
+      "status": "warn",
+      "detail": "mart senza required_columns/primary_key: mart_wifi_od",
+      "action": "completare mart.validate.table_rules per ogni tabella pubblica",
+      "rule": "missing_mart_validation"
+    }
+  ],
   "codelists": []
 }
